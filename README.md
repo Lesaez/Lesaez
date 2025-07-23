@@ -25,12 +25,6 @@
 
 ###
 
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/lesaez/lesaez/output/snake.svg" alt="Snake animation" />
-
-###
-
 <div align="center">
   <a href="www.linkedin.com/in/luis-enrique-saez-arce-2486bb367" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="65" height="43" alt="linkedin logo"  />
